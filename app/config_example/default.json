@@ -1,0 +1,20 @@
+{
+    "local": {
+        "smtp": {
+            "smtpUser": "",
+            "smtpPassword": "",
+            "smtpPort": 465,
+            "smtpServer": "",
+            "mailFrom": ""
+        }
+    },
+    "staging": {
+        "smtp": {
+            "smtpUser": "",
+            "smtpPassword": "",
+            "smtpPort": 465,
+            "smtpServer": "",
+            "mailFrom": ""
+        }
+    }
+}
